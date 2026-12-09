@@ -1,0 +1,40 @@
+{
+  "title": "Reduced-Directional Diffuse (RDD) transport model",
+  "upload_type": "software",
+  "description": "Python implementation of the Reduced-Directional Diffuse (RDD) model for light transport in biological tissue. RDD adds to the diffusion approximation one analytically propagated directional population, coupled conservatively to the diffuse field, and uses only the absorption and reduced scattering coefficients. Includes one-, two-, and three-dimensional finite-volume solvers for RDD and the diffusion approximation.",
+  "creators": [
+    {
+      "name": "García-Cortés, Elvis Anyel",
+      "affiliation": "Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE)",
+      "orcid": "0000-0003-0088-6334"
+    },
+    {
+      "name": "Pérez-Sansalvador, Julio César",
+      "affiliation": "Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE); Secretaría de Ciencia, Humanidades, Tecnología e Innovación (SECIHTI)",
+      "orcid": "0000-0002-2656-3659"
+    },
+    {
+      "name": "Oliveira, Luís M.",
+      "affiliation": "Institute for Systems and Computer Engineering, Technology and Science (INESC TEC); Polytechnic Institute of Porto, School of Engineering",
+      "orcid": "0000-0003-0667-3428"
+    },
+    {
+      "name": "Meglinski, Igor",
+      "affiliation": "Aston Institute of Photonic Technologies, Aston University",
+      "orcid": "0000-0002-7613-8191"
+    },
+    {
+      "name": "Spezzia-Mazzocco, Teresita",
+      "affiliation": "Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE)",
+      "orcid": "0000-0002-1203-2697"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "light transport",
+    "diffusion approximation",
+    "biological tissue",
+    "radiative transfer",
+    "tissue optics"
+  ]
+}
